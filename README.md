@@ -71,3 +71,14 @@ The `-cut` files are the cropped versions the brew actually uses; the files with
 | ![](fools-town/icon-torch.webp) `icon-torch.webp` | Prize icon: torch (cut out) | `--icon-torch` | `url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/fools-town/icon-torch.webp')` |
 | ![](fools-town/yvonne.webp) `yvonne.webp` | Yvonne (Scout's art) | `--art-yvonne` | `url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/fools-town/yvonne.webp')` |
 | ![](fools-town/cordell.webp) `cordell.webp` | Cordell (Scout's art) | `--art-cordell` | `url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/fools-town/cordell.webp')` |
+
+## The Silk Between Worlds
+| File | What it is | Link for Homebrewery |
+|---|---|---|
+| ![](silk-between-worlds/silkwater.png) `silkwater.png` | Silkwater harbour (cover) | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silkwater.png` |
+| ![](silk-between-worlds/maelis.png) `maelis.png` | Maelis Threadbloom | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis.png` |
+| ![](silk-between-worlds/thistlebranch.png) `thistlebranch.png` | Elder Thistlebranch | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/thistlebranch.png` |
+| ![](silk-between-worlds/sanctuary.png) `sanctuary.png` | Sanctuary of the Forgotten Crossing | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/sanctuary.png` |
+| ![](silk-between-worlds/pipwick.png) `pipwick.png` | Pipwick the satyr | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/pipwick.png` |
+| ![](silk-between-worlds/den-map.png) `den-map.png` | Five-platform den map (gridless, unaltered) | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/den-map.png` |
+| ![](silk-between-worlds/silver-widow.png) `silver-widow.png` | The Silver Widow | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silver-widow.png` |
