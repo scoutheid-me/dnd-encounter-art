@@ -82,3 +82,12 @@ The `-cut` files are the cropped versions the brew actually uses; the files with
 | ![](silk-between-worlds/pipwick.png) `pipwick.png` | Pipwick the satyr | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/pipwick.png` |
 | ![](silk-between-worlds/den-map.png) `den-map.png` | Five-platform den map (gridless, unaltered) | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/den-map.png` |
 | ![](silk-between-worlds/silver-widow.png) `silver-widow.png` | The Silver Widow | `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silver-widow.png` |
+
+### Added for the Verdant Silk layout
+- `golden-cocoon.webp` — Maelis's shop interior (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/golden-cocoon.webp
+- `jungle.webp` — Verdant jungle trail (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/jungle.webp
+- `hunting-ground.webp` — Web-strung root cavern (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/hunting-ground.webp
+- `harvest.webp` — Spools, shears and linked bags (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/harvest.webp
+- `web-sheet.webp` — Source sheet for the watermarks (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-sheet.webp
+- `web-edge-1..4.webp` — Faint web-corner page watermarks: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-1..4.webp
+- `maelis-ink / thistlebranch-ink / pipwick-ink / silver-widow-ink .webp` — Scout's character art with the paper flattened to white for multiply blending: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis-ink / thistlebranch-ink / pipwick-ink / silver-widow-ink .webp
