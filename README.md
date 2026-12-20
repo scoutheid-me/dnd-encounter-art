@@ -91,3 +91,45 @@ The `-cut` files are the cropped versions the brew actually uses; the files with
 - `web-sheet.webp` — Source sheet for the watermarks (Higgsfield): https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-sheet.webp
 - `web-edge-1..4.webp` — Faint web-corner page watermarks: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-1..4.webp
 - `maelis-ink / thistlebranch-ink / pipwick-ink / silver-widow-ink .webp` — Scout's character art with the paper flattened to white for multiply blending: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis-ink / thistlebranch-ink / pipwick-ink / silver-widow-ink .webp
+
+### Every Silk image (copy a raw link into Homebrewery)
+- `bag-sandwich.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/bag-sandwich.webp
+- `brood.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/brood.webp
+- `cocoon-exterior.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/cocoon-exterior.webp
+- `cover.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/cover.webp
+- `den-map.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/den-map.png
+- `ethereal-glimpse.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/ethereal-glimpse.webp
+- `golden-cocoon.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/golden-cocoon.webp
+- `harvest.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/harvest.webp
+- `hunting-ground.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/hunting-ground.webp
+- `husk-band.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/husk-band.webp
+- `island-band.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/island-band.webp
+- `jungle.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/jungle.webp
+- `maelis-ink.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis-ink.webp
+- `maelis-white.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis-white.webp
+- `maelis-workshop.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis-workshop.webp
+- `maelis.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/maelis.png
+- `pipwick-ink.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/pipwick-ink.webp
+- `pipwick-white.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/pipwick-white.webp
+- `pipwick.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/pipwick.png
+- `sanctuary.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/sanctuary.png
+- `silkwater.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silkwater.png
+- `silver-widow-ink.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silver-widow-ink.webp
+- `silver-widow.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/silver-widow.png
+- `thistlebranch-ink.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/thistlebranch-ink.webp
+- `thistlebranch-white.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/thistlebranch-white.webp
+- `thistlebranch.png`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/thistlebranch.png
+- `thread-column.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/thread-column.webp
+- `tok-maelis-2.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-maelis-2.webp
+- `tok-maelis.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-maelis.webp
+- `tok-pipwick-2.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-pipwick-2.webp
+- `tok-pipwick.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-pipwick.webp
+- `tok-silver-widow.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-silver-widow.webp
+- `tok-thistlebranch-2.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-thistlebranch-2.webp
+- `tok-thistlebranch.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/tok-thistlebranch.webp
+- `web-edge-1.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-1.webp
+- `web-edge-2.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-2.webp
+- `web-edge-3.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-3.webp
+- `web-edge-4.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-4.webp
+- `web-sheet.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-sheet.webp
+- `widow-descending.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/widow-descending.webp
