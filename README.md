@@ -133,3 +133,8 @@ The `-cut` files are the cropped versions the brew actually uses; the files with
 - `web-edge-4.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-edge-4.webp
 - `web-sheet.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/web-sheet.webp
 - `widow-descending.webp`: https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/silk-between-worlds/widow-descending.webp
+
+## welcome-crawler (Welcome, Crawler: DCC Floor 1 one-shot)
+All files: `https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/<file>`
+Ink (white background): jallow-ink, snik-ink, yipzak-ink, rat-king-ink, bone-sergeant-ink, krenn-ink, death-dozer-ink, loot-box-ink (.webp).
+Scenes: cover, sealed-room, guild, rat-sewers, kobold-tunnels, goblin-warrens, ossuary, stairwell (.webp). Handout: goblin-map.webp.
