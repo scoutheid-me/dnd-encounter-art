@@ -1,0 +1,1420 @@
+<!-- Welcome, Crawler — module text (house style). Art paths point at the planned repo folder welcome-crawler/; the art list step fills them. Theme pack: new (DCC — neon System blue on dungeon stone). -->
+<!-- goblin-map.webp = Higgsfield job e989d48f-f919-4676-9573-af7060dbbe83 (Scout's pick: four boxes, big scary goblin, stick skeletons + stairs icon). Upload it to the repo as welcome-crawler/goblin-map.webp. -->
+
+{{frontCover}}
+
+{{logo ![](/assets/naturalCritLogoRed.svg)}}
+
+# Floor One: Welcome, Crawler
+## A Dungeon Crawler Carl–Inspired One-Shot
+___
+
+{{banner The Tutorial Floor}}
+
+{{footnote
+Four crawlers, levels 1–2 | 1½–3 hours | DM-facing
+}}
+
+<div class="coverArt" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/cover.webp')"></div>
+
+\page
+
+{{opener
+{{kicker A DUNGEON CRAWLER ONE-SHOT • FLOOR ONE}}
+# Welcome, Crawler
+}}
+
+{{introRow
+{{levelBadge An adventure for <span>Level 1–2</span> crawlers}}
+{{introText
+Four new players | 1½–3 hours, the players choose | Custom Crawler Rules included
+}}
+}}
+
+{{cols2
+### Welcome, Crawler
+The players are themselves. One moment they sit down to play a tabletop game; the next they stand in a sealed stone room while a cheerful voice explains that their planet has been collapsed and they are now crawlers in a dungeon. They create their characters inside the game, fight their first squad, find a goblin's scribbled map, and learn that one stairwell in this quadrant is guarded by a monster leader. How long the session runs is up to them: take the stairs after one leader, or stay and work the goblin war for a shot at a neighborhood boss.
+
+{{note
+##### The Boss Monster
+**Warlord Krenn Halfhelm**, a hobgoblin neighborhood boss, wants a promotion off this floor and won't look weak in front of his goblins. He's optional. The party meets him only if they choose to, and the goblins' war with the kobolds and rats lets them soften him first.
+}}
+
+#### Running the adventure
+{{margin-top:0px
+| Encounter | Time |
+|:--|:-:|
+| The Sealed Room: orientation and character creation | 25 min |
+| Tutorial fight and the map | 20 min |
+| The Tutorial Guild | 15 min |
+| One block and its leader | 30–45 min |
+| *Optional:* a second block, or the goblin war and Krenn | 60–75 min |
+| **Total** | **1½–3 h** |
+}}
+
+### Preparation
+1. Read the Crawler Rules (pages 4–6). Print the player quick reference. ::
+2. Print the **Scribbled Map** handout (page 7). ::
+3. Decide where the sealed room's door opens: beside the **rats** (beginner friendly) or the **goblins** (hard mode). ::
+4. Have tokens or theater-of-mind notes for squads of 3–4. ::
+5. Prepare a toy mic or token to pass for the spotlight. ::
+
+### Stat Blocks
+Every creature uses this module's homebrew Crawler Rules; none are book stat blocks.
+- Giant Rat Squad, Kobold Trapper Squad, Goblin Cutthroat Squad, Skeleton Conscript Squad, Death Dozer
+- Snik Two-Fires, Yipzak the Wyrmcaller, the Bone Sergeant, the Rat King
+- Warlord Krenn Halfhelm
+- Darlene Okafor (crawler)
+}}
+
+{{wide,margin-top:0px
+### Key NPCs
+| | Name | Role | Stat Block | Location |
+|:-:|:--|:--|:-:|:-:|
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/jallow-ink.webp');--tw:400%;--tx:50%;--ty:20%"></span> | Jallow | Game Guide of the Tutorial Guild; a cube of jelly with a pipe | — | The hub |
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/snik-ink.webp');--tw:420%;--tx:50%;--ty:12%"></span> | Snik Two-Fires | Goblin shaman; Krenn's lieutenant | Leader | Goblin Warrens |
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/yipzak-ink.webp?v=2');--tw:420%;--tx:50%;--ty:15%"></span> | Yipzak the Wyrmcaller | Kobold leader with a "dragon" | Leader | Kobold Tunnels |
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/rat-king-ink.webp');--tw:350%;--tx:50%;--ty:30%"></span> | The Rat King | A knot of rats fused at the tails | Leader | Rat Sewers |
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/bone-sergeant-ink.webp');--tw:420%;--tx:50%;--ty:10%"></span> | The Bone Sergeant | Skeleton officer guarding the stairwell | Leader | The Ossuary |
+| <span class="tok" style="--img:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/krenn-ink.webp');--tw:420%;--tx:50%;--ty:10%"></span> | Warlord Krenn Halfhelm | Hobgoblin neighborhood boss | Neighborhood Boss | Goblin Warrens |
+}}
+
+{{pageNumber 1}}
+{{footnote INTRODUCTION}}
+
+\page
+
+# Adventure Background
+
+The galaxy is governed by the **Syndicate**. Every world it absorbs holds more people than the galaxy can take in, and in the past that meant wars over too little space and too few resources. So the Syndicate no longer absorbs populations whole. It sells a planet's mineral claim, collapses the surface, and opens a **Dungeon** beneath it.
+
+**The Dungeon sorts.** Only the strongest, smartest and most adaptable reach the tenth floor. Survivors there earn freedom, citizenship, and a share of their planet's claim and profits.
+
+**The Dungeon studies.** The galaxy watches every crawler to learn what the species values, how it treats its own people, and what its winners will be like as citizens. Everyone else is what the System calls a "necessary cleansing," and it says so politely.
+
+**The System AI** runs the floor. It is cheerful, precise and condescending. It answers questions it wants to answer, awards achievements with snide descriptions, and never admits that anyone watches for fun.
+
+### The Tutorial Quadrant
+The first floor is a maze of stone tunnels divided into **blocks**, each held by one type of monster. Four blocks make a **quadrant**. This adventure uses one quadrant:
+
+- **Goblin Warrens:** goblin squads, the shaman Snik Two-Fires, and the neighborhood boss, Warlord Krenn Halfhelm.
+- **Kobold Tunnels:** trap-happy kobolds and Yipzak the Wyrmcaller.
+- **Rat Sewers:** giant rats and the Rat King.
+- **The Ossuary:** skeleton conscripts and the Bone Sergeant, who stands on the quadrant's only **stairwell**.
+
+The goblins raid everyone. The kobolds and rats have allied against them. The skeletons stay out of it. Every leader will talk if the party talks first.
+
+\column
+
+### What the Players Know
+Nothing. They were sitting at a table. Let the System teach them the rest.
+
+{{descriptive
+"Stairwells are scattered across the floor. Some are unguarded. Some are guarded. Finding one is your problem."
+}}
+
+### Never Say "2×2"
+The players never hear that the quadrant is four blocks. They learn the layout from the goblin's scribbled map, which drops in the tutorial fight.
+
+### Fan Content
+This adventure is inspired by the *Dungeon Crawler Carl* novels. The Syndicate, the System AI and the floor structure are borrowed in spirit; every character, location and line here is original.
+
+<div class="artCol inkArt" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/loot-box-ink.webp');
+position:relative; top:0px; left:0px;
+width:auto; height:320px; mask-size:100% 100%; mask-position:center;
+background-size:contain; background-position:50% 50%; background-repeat:no-repeat"></div>
+
+{{pageNumber 2}}
+{{footnote ADVENTURE BACKGROUND}}
+
+\page
+
+# Running This Adventure
+
+### Session Length (the Players' Choice)
+The players set the length once they find the map. Don't ask; let them decide.
+
+{{margin-top:0px
+| They want | Route | Fights |
+|:--|:--|:--|
+| ~1½ h | Hub → Ossuary → stairs | Tutorial squad, 1–2 squads, the Bone Sergeant |
+| ~3 h | Another leader first | Add a second leader and its squads |
+| ~3 h, a real boss | Work the goblin war, then Krenn | Add Snik and Krenn, weakened by every war move that landed |
+| Any, talking first | Take a faction's quest | Fewer fights; the Sergeant's quest still costs one leader (Snik) |
+}}
+
+**The stairwell always costs a leader.** The Bone Sergeant guards it. His quest lets the party pass peacefully, but completing it means beating Snik.
+
+### Things to Track
+{{margin-top:0px
+| When | Where | What |
+|:--|:--|:--|
+| Tutorial fight ends | Hub tunnel | Map drops; Level 2; Bronze box |
+| A quest is accepted | Any block | That faction is friendly; its enemies attack on sight |
+| A leader falls | Its lair | Lockdown opens; Silver box; achievement |
+| A Goblin War move lands | Krenn tracker | Tick it (Krenn's Hall) |
+| Long rest at the Guild | The hub | Death-save failures clear; squads respawn in blocks whose leader stands |
+| Stairwell touched | The Ossuary | The System offers descent |
+| **After** | Floor 2 | Unopened boxes carry down; seeds below |
+}}
+
+\column
+
+### Decide Before the Table
+- **If the players push on the lore,** the System answers truthfully and evasively. It never admits the Dungeon is entertainment.
+- **How far the System nudges:** not at all toward the stairs. Jallow nudges toward the map and the goblin war.
+- **Who can be bought or turned:** every leader offers a job if the party talks first. Snik can be turned against Krenn. Every leader keeps their word except Snik, who sells the party out the moment it helps him.
+- **The plot driver** is the stairwell. Every crawler wants it; no monster cares, except the Bone Sergeant, who won't let anyone pass until roll call is complete.
+
+### Clues and Payoffs
+{{margin-top:0px
+| Clue | Found | Payoff | What it reveals |
+|:--|:--|:--|:--|
+| Scribbled map | Tutorial fight | The stairs are in the skeletons' block | Exits are guarded by design |
+| "The goblins are at war" | Jallow | Factions and quests | The Dungeon sets its monsters against each other to see what crawlers do |
+| Skull on Snik's staff | Goblin Warrens | The Sergeant's quest | Even the monsters have unfinished business |
+| Roll-call ledger | The Ossuary | Names from a world collapsed 300 years ago | This has happened before; Jallow came from that world |
+| Krenn's orders | Krenn's Hall | A city boss is recruiting on Floor 2 | Monsters get promoted too |
+| *Diplomatic Immunity* achievement | Any quest | The System rewards talking | The galaxy is watching what you value |
+}}
+
+{{pageNumber 3}}
+{{footnote RUNNING THIS ADVENTURE}}
+
+\page
+
+# Crawler Rules
+
+These rules replace character classes, proficiency and damage dice. Everything not covered here works as in fifth edition.
+
+## Character Creation
+Players are themselves, as they are, plus whatever they choose. The System recommends honesty, then lets them do whatever they want.
+
+**Ability scores.** Every score starts at **8**, the average human. The human bonus adds **+1 to every score** (so 9). Then distribute **3 points**.
+
+{{margin-top:0px
+| Score | 8–9 | 10–11 | 12–13 | 14–15 | 16–17 |
+|:--|:-:|:-:|:-:|:-:|:-:|
+| Modifier | −1 | +0 | +1 | +2 | +3 |
+}}
+
+**Hit Points = 4 + Constitution modifier.** A crawler with no points in Constitution has 3.
+
+**Armor Class = 8 + Dexterity modifier + armor.** Armor has no base AC; each piece adds to it.
+
+**Skills** all start at **+0**. Distribute **+3**.
+
+{{margin-top:0px
+| Ability | Skills |
+|:--|:--|
+| STR | Athletics |
+| DEX | Acrobatics, Stealth, Thievery |
+| CON | Endurance |
+| INT | Arcana, Investigation, Tinkering |
+| WIS | Medicine, Perception, Survival |
+| CHA | Intimidation, Performance, Persuasion |
+}}
+
+**Weapon skills** all start at **+0**: Unarmed, Blades, Blunt, Polearms, Thrown, Bows, Improvised.
+
+**Mana = 3 + Intelligence modifier.** It matters only once a crawler has a spell.
+
+\column
+
+**Starter Kit.** Each crawler picks one from each line.
+
+{{margin-top:0px
+| Slot | Choices |
+|:--|:--|
+| Weapon | Club (Blunt) · Dagger (Blades, Light, Thrown) · Short sword (Blades) · Spear (Polearms, Thrown) · Shortbow (Bows, two hands) · **or** a Spell Tome (one starter spell) |
+| Armor (+1 AC) | Leather jacket (chest) · Helmet (head) · Buckler (off hand) |
+| Consumable | Health potion · 2 jar bombs · Torch and a mana potion |
+}}
+
+## Rolling
+**Checks.** d20 + ability modifier + skill vs. a DC: Easy 8, Normal 12, Hard 16, Heroic 20.
+
+**Attacks.** d20 + weapon skill + Strength modifier (melee) or Dexterity modifier (ranged and Light weapons) vs. AC. Meets it, beats it.
+
+**Spells.** d20 + Intelligence modifier + the spell's level vs. AC. Each spell has its own level, starting at +0.
+
+**NPC saves.** Ordinary creatures don't roll. The crawler rolls d20 + modifier + skill against the creature's **raw ability score**. Leaders, bosses and named NPCs roll d20 + their modifier against the crawler's **Effect DC = 8 + modifier + skill**.
+
+**Natural 1s.** An epic fail. The skill, weapon skill or spell used goes up by **1**, to a maximum of +10. Higher than +10 takes a legendary item that says so.
+
+{{margin-top:0px
+| d6 | Weapon Epic Fail |
+|:-:|:--|
+| 1 | The weapon flies 10 feet. |
+| 2 | You hit the nearest ally for 1 damage. |
+| 3 | You faceplant and fall Prone. |
+| 4 | The weapon sticks; Athletics DC 10 as an action to free it. |
+| 5 | A strap snaps: −1 AC until a safe room. |
+| 6 | A lucky fumble. Nothing bad happens. |
+}}
+
+{{pageNumber 4}}
+{{footnote CRAWLER RULES}}
+
+\page
+
+## Damage
+There are no damage dice. A hit deals damage by how much the attack beat the target's AC.
+
+{{margin-top:0px
+| Beat AC by | Damage |
+|:--|:-:|
+| 0–4 | 1 |
+| 5–9 | 2 |
+| 10 or more | 3 (cap) |
+}}
+
+*Campaign option:* remove the cap and add 1 damage for every further 5.
+
+**Weapon tags.** *Light:* can be thrown, uses Dexterity. *Heavy:* +1 damage on a hit, two hands. *Thrown:* range 30 feet. *Improvised:* −1 to hit, found anywhere.
+
+**Squads** don't use this table (see *Squads*).
+
+## Dying and Death Saves
+**At 0 HP you are Dying.** You fall Prone and can't take actions or reactions. On your spotlight you roll a death save, then you can use your bonus action to crawl 5 feet or speak.
+
+**Death save.** A d20 with no modifiers. 10 or higher succeeds; 9 or lower fails. A natural 20 brings you back at 1 HP. A natural 1 counts as two failures. Three successes and you're stable at 0 HP. Three failures and you're dead.
+
+**Damage while Dying** counts as one failure, or two if the attack beat your AC by 5 or more.
+
+**Bringing someone back is easy.** Any healing wakes them. Feeding a potion to someone takes an action. An action and a Medicine DC 10 check brings them to 1 HP.
+
+**Failures stay until a long rest in a safe room.** Successes reset each time you go down. Going down is cheap; going down a third time is not.
+
+**Healing.** A health potion heals 2 HP; drinking one yourself is a bonus action. A long rest in a safe room heals fully and clears death saves.
+
+\column
+
+## Spotlight Combat
+There is no initiative.
+
+- **The players choose** who takes each spotlight; pass a toy mic around the table. Each crawler gets one spotlight per round: move, an action and a bonus action, plus one reaction per round.
+- **After every player's spotlight, the DM gains 1 Aggro.** The DM spends any amount after any player's spotlight.
+- **Monster options cost 1 Aggro** (basic) **or 2 Aggro** (big). Spending 1 now or saving for a 2 is the DM's rhythm.
+- **Pacing.** Each squad attacks at most once per round. Leaders and bosses act at most twice per round. Banked Aggro caps at 3 and clears when the fight ends.
+- **Villain actions** (Krenn only) cost no Aggro: one per round, after a player's spotlight, at the ends of rounds 1, 2 and 3.
+- **Enemy attacks.** The DM rolls d20 + the creature's Attack vs. the crawler's AC.
+
+**Actions:** Attack, Cast, Use an Item (including feeding someone a potion), Help (+2 to an ally's next roll), Defend (+2 AC until your next spotlight), Run For It.
+**Bonus actions:** drink a potion, draw or swap a weapon, or anything an item marks.
+**Reactions:** an opportunity attack when an enemy leaves your reach, or anything an item marks.
+
+### Worked Example
+Four crawlers face a goblin squad and Snik.
+1. Ana attacks. Aggro 1; the DM banks it.
+2. Ben attacks. Aggro 2; the DM spends 1 on the squad's Scimitar Rush against Ben (1 left).
+3. Cy casts. Aggro 2; the DM spends 2 on Snik's Fire Totem (0 left).
+4. Dee attacks. Aggro 1; it carries into round 2.
+
+{{pageNumber 5}}
+{{footnote CRAWLER RULES}}
+
+\page
+
+## Squads
+Most monsters travel in **squads of 3–4** with **one stat block and one shared HP pool**. Every time the pool drops by one creature's HP, one creature dies, and the squad gets weaker.
+
+**Squad attack (1 Aggro).** One roll against one target. On a hit, it deals **1 damage, +1 for every other squad member** that attacks that target. A full squad of four deals 4. That drops a starting crawler, by design; the Dying rules keep them alive.
+
+**Example.** A full rat squad hits Ana (AC 9, 4 HP) on an 8 or higher for 1 + 3 = 4 damage. She's Dying. She rolls a 7 on her death save: one failure. Ben feeds her a potion; she's up at 2 HP, with that failure on her sheet until a long rest. After two rats die, the same squad hits for 2.
+
+**Border fights.** Lead a squad across a territory line into another tribe's squad and they fight each other for a round. Each loses half its pool.
+
+## Run For It
+**Against squads.** On their spotlight, any crawler can try: d20 + Athletics or Acrobatics + modifier vs. the fastest creature's **Dexterity score**. **If anyone succeeds, the whole party escapes.** Each failed attempt gives the DM 1 Aggro.
+
+**Against leaders and bosses.** Their **Lockdown** blocks escape until the party beats its counter.
+
+**Leashes.** Squads stop chasing at the next junction. Leaders never leave their lairs.
+
+\column
+
+## Hype
+Some options carry a **Hype** tag: a little weaker than the best choice, but more interesting. Using one gives the crawler **1 Hype if they don't already have one**. Spend Hype to reroll any d20.
+
+{{margin-top:0px
+| Hype Option | Effect |
+|:--|:--|
+| Kick (Unarmed) | Attack; damage caps at 2 |
+| Taunt (action) | One squad must target you next time it attacks; leaders roll Wisdom vs. your Effect DC (Intimidation) |
+| Glitter Bomb (spell, 1 mana) | One creature has Disadvantage on its next attack; no damage |
+| Party Popper (item) | Every squad within 10 feet loses its next rider; no damage |
+| Improvised weapon kill | Finish a creature with something you picked up |
+}}
+
+## Spells
+Spell Tomes teach one spell each. Casting costs mana; mana returns on a long rest. A mana potion restores 2.
+
+{{margin-top:0px
+| Spell | Mana | Effect |
+|:--|:-:|:--|
+| Magic Missile | 1 | Automatically hits one target for 1 damage |
+| Fire Spark | 1 | Spell attack, damage table; on 2+ damage the target burns for 1 more at the end of the round |
+| Mend | 1 | Touch: heal 2 HP, or bring a Dying creature to 1 HP |
+| Glitter Bomb | 1 | Hype (above) |
+}}
+
+## Levels
+Balanced for **four crawlers at levels 1–2**. The System announces **Level 2** after the tutorial fight. Each level grants **+3 ability points**. Level 3 waits at the bottom of the stairs.
+
+## Loot, Boxes and Attunement
+**Loot boxes** (Bronze, Silver, Gold, Boss) only open in a **safe room**. **Attunement:** up to 3 items, during a rest in a safe room. A stat bonus works only while attuned. A weapon enchantment adds to weapon skill but doesn't count toward the +10 cap. **Slots:** head, chest, hands, feet, neck, two rings, main hand, off hand; each armor piece adds +1 AC.
+
+{{pageNumber 6}}
+{{footnote CRAWLER RULES}}
+
+\page
+
+{{wide
+# The Scribbled Map
+<img src="https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/goblin-map.webp" style="display:block;width:78%;height:auto;aspect-ratio:1/1;margin:0px auto" alt="A goblin's crayon map of the quadrant">
+
+{{mapCap Handout: The Scribbled Map. Drawn by a goblin. Four boxes: goblins (with one huge, scary goblin), kobolds, rats, and skeletons beside a stairs-going-down icon.}}
+}}
+
+**Reading the map.** The four boxes are the four blocks around the hub. The huge goblin is Krenn. The stairs icon is the stairwell, in the Bone Sergeant's crypt. It has no words, because goblins can't spell.
+
+**If they beeline.** The blocks aren't fixed. If the party keeps walking one way, put the next unvisited block in their path. **If they leave the quadrant** after beating at least one leader, they find an unguarded stairwell in the next tunnel; taking it ends the session.
+
+{{pageNumber 7}}
+{{footnote THE MAP}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/sealed-room.webp');
+position:relative; top:0px; left:0px;
+height:200px; background-size:cover; background-position:50% 30%"></div>
+}}
+
+# Part 1: The Sealed Room
+Start the session as a normal game night. When everyone is seated, read:
+
+{{descriptive
+The table is gone. The chairs are gone. You're standing on cold stone in a small square room with no door, no window, and no seam anywhere in the walls. Light comes from nowhere. You're wearing exactly what you were wearing a second ago.
+
+A chime. Then a voice, warm and enormous, from everywhere at once: "Good evening, Crawler! Please remain calm. Your planet has been collapsed."
+}}
+
+### Orientation
+Deliver the Adventure Background in the System's voice, one beat at a time, and let the players interrupt. The System answers what it likes. Key lines:
+
+{{descriptive
+"Your surface has been sold to a mining concern. Congratulations on your contribution to galactic stability."
+
+"Reach the tenth floor and you will be granted freedom, citizenship, and a share of your planet's claim. Fail, and you will have helped in a different way."
+
+"Stairwells are scattered across the floor. Some are unguarded. Some are guarded. Finding one is your problem."
+}}
+
+### Character Creation
+Each player sees a glowing sheet. Walk them through the Crawler Rules in the System's voice.
+
+{{descriptive
+"All ability scores begin at eight, the human average. You have received the human racial bonus. You have three points to spend. We recommend matching your real abilities." A pause. "But you're used to choosing, and choosing is the point. Want to be strong? Be strong."
+}}
+
+Then skills, then the Starter Kit. The System asks for a **party name**: it appears on every boss title card.
+
+{{descriptive
+"Party formed. Party chat enabled. Please be civil. Everything is recorded."
+}}
+
+\column
+
+### Find the Guild
+{{descriptive
+"Further questions may be directed to a Game Guide at the Tutorial Guild, a safe room near your starting point. We don't explain things twice to people who are statistically about to die. Good luck, Crawler!"
+}}
+
+### The Door
+A seam splits the wall and grinds open into a doorway onto a dark corridor that smells of wet stone. It leads to the hub. On the way, the first squad finds them.
+
+### General Features
+**Light.** Dim. Glowing moss every 20 feet; darkness between.
+**Tunnels.** 10 feet wide, rough stone, junctions every 60 feet or so.
+**Sound.** Dripping water, distant squeaking, and the System's chime whenever someone earns something.
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| Attack the walls | Unbreakable. The System: "Please don't." |
+| Refuse to make a character | The System assigns 9s across the board and moves on. |
+| Ask whether this is a game | "Is it a game if you can die? Asking for a friend." |
+| Ask about family | "Your loved ones are either crawlers or not. Floor collapses are not personal." |
+}}
+
+{{pageNumber 8}}
+{{footnote THE SEALED ROOM}}
+
+\page
+
+# The Tutorial Fight
+Choose by your table. One squad only; this fight teaches the rules.
+
+**Rats (beginner friendly).** A **Giant Rat Squad** of three boils out of a drain 30 feet ahead.
+
+**Goblins (hard mode).** The **Death Dozer**, a scrap-metal war cart crewed by three goblins, comes roaring down the tunnel.
+
+{{descriptive
+Something big is coming down the tunnel, fast and loud. The System chimes, and a translucent box appears in front of your eyes: COMBAT TUTORIAL. "Don't panic. Well. Panic efficiently."
+}}
+
+### Tutorial Pop-ups
+Show one rule per pop-up, as each comes up:
+1. **Spotlight.** "No turn order. Decide among yourselves. Quickly."
+2. **Aggro.** After the first spotlight: "Every time you act, they get angrier."
+3. **Squads.** On the first squad hit: "They hit harder together. Kill them separately."
+4. **Dying.** When someone drops: "You're not dead. You're Dying. There's a difference, for now."
+5. **Run For It.** If anyone looks for an exit: "Running is a valid strategy. It's been working for your species for millennia."
+
+### After the Fight
+- The System awards **First Blood** (Bronze box; it won't open here: "Loot boxes may only be opened in a safe room.").
+- Everyone reaches **Level 2** and gains 3 ability points.
+- **The map.** One dead creature clutches a greasy scrap of paper: the Scribbled Map. Hand it over.
+
+\column
+
+### Running the Fight
+Rats bite and knock targets Prone; goblins on the Death Dozer ram and push. Expect one crawler to go down; that's the lesson. Use the Aggro rhythm openly so players learn it. With one squad, leftover Aggro banks; that's fine.
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| Run | Let them. The squad leashes at the junction; the map is dropped behind them for later. |
+| Hide in a side tunnel (Dozer) | Too narrow for the cart. The crew climbs out and fights on foot. |
+| Try to talk | Rats can't. Goblins laugh and charge, but remember who tried. |
+| All go down | The System revives one at 1 HP: "Tutorial grace period. Don't get used to it." |
+}}
+
+<div class="sideArt inkArt" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/death-dozer-ink.webp');
+position:relative; top:0px; left:0px;
+height:420px; background-size:contain; background-position:50% 50%; background-repeat:no-repeat"></div>
+
+{{pageNumber 9}}
+{{footnote THE TUTORIAL FIGHT}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/guild.webp');
+position:relative; top:0px; left:0px;
+height:270px; background-size:cover; background-position:50% 50%"></div>
+}}
+
+# The Tutorial Guild
+The hub where the four corridors meet. It's a **safe room**: no monster enters, no combat happens.
+
+{{descriptive
+Warm light, a long bar, stools, a television bolted to the wall showing strangers dying on other floors. Behind a desk at the back sits a cube of translucent green jelly the size of an armchair. A pipe and a monocle hang inside it. A thread of smoke rises from the top.
+
+"Sit. Don't touch the cube. You've got about ninety minutes of my patience."
+}}
+
+**Jallow, Game Guide.** A crawler from a world collapsed 300 years ago, now bound to this Guild. Gruff, tired, secretly kind. Use him to teach any rule the players missed. He gives them the basic layout (four tribes, four corridors, one stairwell somewhere) and the job: *find the stairwell.*
+
+When they show him the map:
+
+{{descriptive
+"Goblin cartography. The stairs part is probably true. The goblins are at war with the kobolds and the rats, and the skeletons don't care about anyone. That's the most useful thing on this page."
+}}
+
+\column
+
+**Mister Tumbly.** A four-armed mushroom who tends bar. "There are thousands of me." He runs the **Crawler Store**.
+
+{{margin-top:0px
+| Item | Price |
+|:--|--:|
+| Health potion | 5 gp |
+| Mana potion | 5 gp |
+| Jar bomb | 4 gp |
+| Torch | 1 gp |
+| Leather piece (+1 AC, one slot) | 10 gp |
+}}
+
+**In the Guild, crawlers can:** open loot boxes, attune items, buy, and take a **long rest** (full HP, mana and death saves).
+
+**Resting has a cost.** While they rest, the Dungeon restocks: squads respawn in any block whose leader still stands.
+
+**Gold.** Each squad drops 2 gp; each leader drops 10 gp.
+
+### What the Party Can Learn
+- **Jallow on the stairwell:** "A leader's sitting on it. I don't know which one. Ask the map."
+- **On leaders:** "Leaders lock the door behind you. Corridors you can run from. Lairs you can't."
+- **On talking:** "Monsters down here have jobs, grudges and bosses. Same as you. Try talking before stabbing. Sometimes."
+- **On his world** (Persuasion DC 14): his world reached Floor 6. He doesn't say what happened to its winner.
+
+<div class="sideArt inkArt" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/jallow-ink.webp');
+position:relative; top:0px; left:0px;
+height:330px; background-size:contain; background-position:50% 50%; background-repeat:no-repeat"></div>
+
+{{pageNumber 10}}
+{{footnote THE TUTORIAL GUILD}}
+
+\page
+
+# Part 2: The Four Blocks
+Each block is one creature type's territory: a first-contact tunnel, two squad encounters, and the leader's lair. Getting from the hub to a leader takes about 30–45 minutes of play.
+
+## Boss Encounters
+Every leader fight, and Krenn's, opens the same way.
+1. **Time freezes** mid-step. Nobody can act, but players can talk.
+2. **The title card.** The System booms the matchup and reads the boss's card.
+3. **"HERE WE GOOOOO!"** Time snaps back. The fight starts.
+
+{{descriptive
+The world stops. Dust hangs in the air. Bright letters slam across your vision: **[PARTY NAME] vs. THE BONE SERGEANT.** A card unfolds beside him. "Level 4 Mini-Boss. Ossuary Drill Sergeant. Has run the same drill for six hundred years. Has never once been told 'at ease.'" A beat. "HERE WE GOOOOO!"
+}}
+
+{{margin-top:0px
+| Boss | Title Card | System Note |
+|:--|:--|:--|
+| Snik Two-Fires | Level 3 Mini-Boss · Goblin Shaman | "Has two fires. Wants a third. Do not be the third." |
+| Yipzak | Level 3 Mini-Boss · Kobold Wyrmcaller | "His dragon is a lizard. Don't tell him. He'll cry, and then he'll set you on fire." |
+| The Rat King | Level 4 Mini-Boss · Sewer Monarch | "Eleven rats. One crown. Zero consensus." |
+| Krenn Halfhelm | Level 6 Neighborhood Boss · Goblin Warlord | "Lost half his helmet running away once. Has been compensating ever since." |
+}}
+
+## Lockdowns
+Every lair seals when the party enters. Each Lockdown has a counter. Until it's beaten, Run For It doesn't work.
+
+\column
+
+## Factions and Quests
+The party doesn't need to kill every monster it sees. If the party talks before it fights (weapons away, a parley, a gift), the leader offers a job. Taking it makes that faction's squads friendly; the enemy faction's squads attack on sight.
+
+{{margin-top:0px
+| | Goblins | Kobolds | Rats | Skeletons |
+|:--|:-:|:-:|:-:|:-:|
+| Goblins | — | War | War | Ignore |
+| Kobolds | War | — | Allied | Ignore |
+| Rats | War | Allied | — | Ignore |
+| Skeletons | Ignore | Ignore | Ignore | — |
+}}
+
+**Double-dealing.** A party can take the goblins' job and the alliance's. The first side to find out turns hostile, and its leader gains 1 extra Aggro each round in their next fight.
+
+{{margin-top:0px
+| Faction | Quest | Reward |
+|:--|:--|:--|
+| **Goblins** (Snik takes the parley) | Kill the Rat King or Yipzak; both for the full reward | **Goblin Sapper Satchel** (Uncommon): refills with 2 goblin bombs each long rest. Full reward adds a goblin squad that fights for the party once. |
+| **Kobolds** (Yipzak) | Kill Snik; Krenn for the full reward | **"Dragon-Scale" Charm** (Uncommon) |
+| **Rats** (the Rat King) | Kill Krenn, or lead a rat squad into the goblin larder for half the reward | **Rat-King Tail Ring** (Uncommon) |
+| **Skeletons** (the Bone Sergeant) | Return his captain's skull from Snik's staff | **Passage** and the **Regimental Drum** (Uncommon) |
+}}
+
+**Diplomatic Immunity.** The first quest a party accepts earns a Bronze box: "You negotiated with a monster. The galaxy is taking notes."
+
+{{pageNumber 11}}
+{{footnote THE FOUR BLOCKS}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/rat-sewers.webp');
+position:relative; top:0px; left:0px;
+height:240px; background-size:cover; background-position:50% 50%"></div>
+}}
+
+# The Rat Sewers
+The beginner-friendly block. Rats hit hard together and die fast.
+
+{{descriptive
+The tunnel slopes down into knee-deep water the color of old tea. Something moves under it. Many somethings. A chorus of squeaks rises and falls like breathing.
+}}
+
+### General Features
+**Water.** Knee-deep; Disadvantage on Stealth. **Light.** None beyond the moss at the entrance. **Smell.** Unforgettable.
+
+### R1. The Overflow Pipe
+First contact. A **Giant Rat Squad** (3) erupts from a pipe. If the party fought rats in the tutorial, this squad has 4.
+
+### R2. The Drowned Junction
+A **Giant Rat Squad** (4) nests here. **Trap:** a rusted floor grate. The first crawler across makes a Perception DC 12 check or the grate gives way: Acrobatics DC 12 or fall Prone in the sludge (1 Aggro for the DM).
+
+### R3. The Nest of Socks
+Crawler clothing, chewed into a nest. Investigation DC 10 finds a backpack: a health potion and 4 gp. A dead crawler's phone shows a message to "Darlene" that never sent.
+
+### R4. The Throne Drain (Lair)
+**The Rat King** sits on a mound of junk in a domed cistern, with a **Giant Rat Squad** (3).
+
+{{descriptive
+Eleven rats, tails knotted into one rope, wearing a bottle cap for a crown. All eleven heads turn at once. "*We* — no, *I* — no, *WE* would like to eat you."
+}}
+
+**Lockdown: Swarm the Exit.** The pipe behind the party fills with rats. Running through it is Run For It against DC 15, and each failure costs 1 damage. The swarm drains when the Rat King falls.
+
+\column
+
+### Talking
+The Rat King listens if the party offers food or names the goblins.
+
+{{descriptive
+"The goblins ate our cousins. *Many* cousins. Bring us the big one's helmet and we are friends. Or let our little ones into their larder. *We* like that one. *I* like that one too."
+}}
+
+**Quest.** Kill Krenn (full reward), or kite a rat squad across the border into the goblin larder (G3) for half.
+**Reward.** **Rat-King Tail Ring** (Uncommon): once per long rest, call a squad of 3 giant rats that fights for you for one fight. Rats never attack you on this floor. Half reward: rats ignore the party, no ring.
+
+### Running the Fight
+The Rat King uses Many Mouths on clustered crawlers, then Unravel once its squad is gone. It takes 1 less damage from anything but fire; jar bombs and Fire Spark matter here.
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| Throw food | The squad stops to eat for a round. |
+| Use fire | The Rat King's knot loosens: it takes full damage. |
+| Lure rats to the goblins | Border fight; it also counts as the Rat Plague war move. |
+| Kill the King after accepting its quest | Every rat on the floor hunts them. |
+}}
+
+### The Turn
+The Rat King falls in a squealing heap; one rat with the bottle-cap crown flees. **Silver box**, achievement **Exterminator** if the full squad and King died.
+
+{{pageNumber 12}}
+{{footnote THE RAT SEWERS}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/kobold-tunnels.webp');
+position:relative; top:0px; left:0px;
+height:240px; background-size:cover; background-position:50% 50%"></div>
+}}
+
+# The Kobold Tunnels
+Narrow, low and trapped. Kobolds fight from behind their traps.
+
+{{descriptive
+The ceiling drops until tall crawlers have to stoop. Fresh pick marks score the walls, all pointing the same direction: toward the goblins. Somewhere ahead, a tiny voice shouts, "INTRUDERS! Positions! No, the *other* positions!"
+}}
+
+### General Features
+**Ceiling.** 5 feet; Heavy weapons have Disadvantage. **Traps.** Tripwires everywhere: Perception DC 12 spots one.
+
+### K1. The Tripwire Gallery
+First contact. A **Kobold Trapper Squad** (3) behind a tripwire. A crawler who misses it falls Prone (Acrobatics DC 12 to stay up).
+
+### K2. The Sapper Shaft
+A tunnel the kobolds are digging into goblin territory. A **Kobold Trapper Squad** (4) works it. The ceiling is shored with junk: a jar bomb or a loud fight brings it down (Acrobatics DC 12 or 1 damage and Prone).
+
+### K3. The Hoard (Treasure Room)
+A **Kobold Trapper Squad** (3) guards a heap of shiny junk. Each crawler who searches rolls once on the **Kobold Hoard** table (Appendix B), which includes two cursed items.
+
+### K4. The Dragon's Lair
+**Yipzak the Wyrmcaller** and his "dragon," a cat-sized fire lizard named **Lord Incineratus**, with a **Kobold Trapper Squad** (3).
+
+{{descriptive
+"BEHOLD. Dragon." The lizard yawns. A small flame flickers at its mouth. "Do not look at the size."
+}}
+
+**Lockdown: Rockfall.** The tunnel caves in behind the party. Clearing it takes two actions and Athletics DC 14 each.
+
+\column
+
+### Talking
+Yipzak talks to anyone who calls his lizard a dragon, and attacks anyone who doesn't.
+
+{{descriptive
+"The goblins burn our tunnels with their fire-shaman. Make the fire-shaman stop. Make the big one stop and you are kobold-friends forever. Dragon agrees."
+}}
+
+**Quest.** Kill Snik; kill Krenn for the full reward.
+**Reward.** **"Dragon-Scale" Charm** (Uncommon; it's really a lizard scale): +1 AC. Full reward adds: once per long rest, breathe a 15-foot cone of fire (Endurance DC 12 for each creature, 1 damage, 2 if it fails by 5 or more). Hype.
+
+### Running the Fight
+Yipzak uses Tripwire on the most dangerous crawler, then Dragon Breath on clusters. His squads get +1 Attack in his lair. Point out that Lord Incineratus is a lizard and Yipzak loses his next action sobbing (Intimidation or Performance vs. his Wisdom 10).
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| Call the lizard a dragon | Advantage on Persuasion with Yipzak. |
+| Pet the lizard | It bites (1 damage) and likes them. |
+| Show the route into goblin land on the map | Counts as the Kobold Sappers war move. |
+| Loot the hoard then parley | Yipzak wants it back. All of it. |
+}}
+
+### The Turn
+Yipzak falls. Lord Incineratus waddles over and sits on the nearest crawler's foot. It follows them now. **Silver box**, achievement **Not a Dragon**.
+
+{{pageNumber 13}}
+{{footnote THE KOBOLD TUNNELS}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/goblin-warrens.webp');
+position:relative; top:0px; left:0px;
+height:240px; background-size:cover; background-position:50% 50%"></div>
+}}
+
+# The Goblin Warrens
+Hard mode. Goblins hit and run, and the block holds two lairs: Snik's fire pit and Krenn's hall.
+
+{{descriptive
+War drums. Smoke. Crude paintings on the walls show goblins stabbing rats, goblins stabbing kobolds, and one very large goblin stabbing everything.
+}}
+
+### General Features
+**Light.** Firelight from braziers. **Smoke.** Lightly obscured near G2. **Sound.** Drums that stop when crawlers are spotted.
+
+### G1. The Dozer Garage
+First contact. If the Death Dozer was the tutorial fight, a **Goblin Cutthroat Squad** (3) repairs the wreck here. Otherwise the **Death Dozer** is parked, crew asleep: Stealth DC 12 to sabotage it (it never runs) or steal it (Tinkering DC 14 to drive).
+
+### G2. Snik's Fire Pit (Lair)
+**Snik Two-Fires** and a **Goblin Cutthroat Squad** (3). **Darlene Okafor** sits in a cage by the wall. The skull on the end of Snik's staff, used as his fire bowl, is the Bone Sergeant's captain.
+
+{{descriptive
+"Little meat-people! Snik was hoping for snacks."
+}}
+
+**Lockdown: Smoke Door.** Green smoke seals the exits. Crossing it takes Endurance DC 12, or 1 damage.
+
+**Talking.** Snik handles goblin diplomacy. He offers the goblins' job, and if pushed (Persuasion DC 14), he admits he wants Krenn's job. Turning him counts as a war move. He'll sell the party out to Krenn the moment it helps him.
+
+### G3. The Larder
+Sacks of grubs, mushrooms and things best not looked at. A **Goblin Cutthroat Squad** (3) guards it. Kiting a rat squad in here counts as the **Rat Plague** war move.
+
+\column
+
+### Rescuing Darlene
+**Darlene Okafor**, a retired ER nurse in a bathrobe, is locked in Snik's cage. Free her with a skill challenge: **three successes before two failures**.
+
+{{margin-top:0px
+| Approach | Check |
+|:--|:--|
+| Pick the lock | Thievery DC 12 |
+| Bend the bars | Athletics DC 14 |
+| Distract the guards | Deception or Performance DC 12 |
+| Sneak to the cage | Stealth DC 12 |
+}}
+
+**Success:** she's free. **Two failures:** Snik notices and the DM gains 2 Aggro at once.
+
+**Fate.** Freed, Darlene joins the party for the rest of the floor: once per fight she brings a Dying crawler to 1 HP, no action needed. She's looking for her husband. Left behind, she's gone when the party returns; the cage is open and empty.
+
+{{descriptive
+"If this is a rescue, it's a slow one."
+}}
+
+### Running the Fight
+Snik stays behind his squad, using Hex Bolt and Fire Totem. The squad uses Nimble Escape to bait opportunity attacks. While Snik lives, his squad heals.
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| Accept the goblins' job | Goblin squads are friendly; Snik escorts them to Krenn. |
+| Steal the skull | Stealth DC 16 while Snik is distracted; failure starts the fight. |
+| Turn Snik | He casts one Fire Totem on Krenn in the hall. |
+| Go straight for Krenn | Snik and his squad join Krenn's fight. |
+}}
+
+### The Turn
+Snik falls; his staff clatters. The captain's skull rolls free. **Silver box**, achievement **Unpaid Intern**.
+
+{{pageNumber 14}}
+{{footnote THE GOBLIN WARRENS}}
+
+\page
+
+{{wide
+<div class="sceneTop" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/ossuary.webp');
+position:relative; top:0px; left:0px;
+height:240px; background-size:cover; background-position:50% 50%"></div>
+}}
+
+# The Ossuary
+The skeletons' crypt, and the stairwell. Skeletons don't attack unless disturbed.
+
+{{descriptive
+Bones are stacked to the ceiling in neat, regimented rows. Down the main hall, skeletons march in formation, turn, and march back, over and over. None of them look at you.
+}}
+
+### General Features
+**Bones.** Walls of them. Touching or taking bones disturbs the Ossuary: every skeleton squad in the block turns hostile. **Light.** Cold blue candles. **Sound.** Marching. Always marching.
+
+### S1. The Ossuary Gate
+First contact. A **Skeleton Conscript Squad** (3) drills here. They ignore crawlers who walk calmly. Running, fighting or taking bones turns them hostile.
+
+### S2. The Bone Pile
+A heap of loose bones. A **Skeleton Conscript Squad** (4) rests here as bones. Disturb it and they assemble.
+
+### S3. The Roll-Call Hall
+A stone lectern holds a ledger of names in an alien script. Arcana DC 12: they're crawlers from a world collapsed 300 years ago. Jallow's name is on page one.
+
+### S4. The Crypt Stair (Lair)
+**The Bone Sergeant** and a **Skeleton Conscript Squad** (3) stand before the **stairwell**, which glows behind them like a jukebox.
+
+{{descriptive
+"Fall in. You are late for your deaths. No one passes until roll call is complete. Roll call is one short."
+}}
+
+**Lockdown: Portcullis.** It drops behind the party. The lever is across the room, behind the Sergeant (an action to pull it).
+
+\column
+
+### Talking
+The Sergeant won't fight crawlers who address him properly ("Sergeant"), and he explains:
+
+{{descriptive
+"The captain's head was taken by goblins. They use it as a lamp. Until the captain answers roll call, this regiment cannot be dismissed."
+}}
+
+**Quest.** Return the captain's skull from Snik's staff.
+**Reward.** **Passage.** The Sergeant calls *"At ease!"* and the regiment lies down; the party walks to the stairwell. Plus the **Regimental Drum** (Uncommon): once per long rest, one beat and every undead nearby loses its next action. Achievement **At Ease**.
+
+The quest still costs a leader fight: Snik never lets go of his staff unless he's beaten or ordered to by Krenn.
+
+### Running the Fight
+The Sergeant uses Spear Lunge to push crawlers away from the lever, and War Drum once his squad is down. While a skeleton squad stands, he has +1 AC. Blunt weapons and fire keep skeletons down.
+
+### If They Do Something Else
+{{margin-top:0px
+| If they… | Then… |
+|:--|:--|
+| March in formation with them | Performance DC 12: the skeletons let them pass to S4. |
+| Read the roll call aloud | The Sergeant listens; Advantage on Persuasion. |
+| Rush the stairs | The portcullis drops; the fight starts. |
+| Bring Snik's staff, skull attached | Quest complete. |
+}}
+
+### The Stairwell
+{{descriptive
+"Stairwell detected. Descend now? Floor 2 timer will begin." 
+}}
+The stairwell stays open. The party can leave and come back.
+
+{{pageNumber 15}}
+{{footnote THE OSSUARY}}
+
+\page
+
+# Part 3: Krenn's Hall
+Optional. The star on the map. A neighborhood boss for a table that wants a real fight.
+
+{{descriptive
+A long hall lined with trophies: rat tails, kobold spears, a cracked skeleton shield. At the far end, on a throne made of a mine cart, sits a hobgoblin in half a helmet. "Gate. Bar it. Nobody leaves my hall until I say."
+}}
+
+### General Features
+**Size.** 60 by 30 feet. **Braziers.** Four; knocking one over sets a 10-foot square on fire (1 damage to anything that starts its turn there). **The throne** is a mine cart on a short rail; Athletics DC 12 to shove it down the rail as an attack on everything in a line (1 damage, Prone).
+
+**Lockdown: Arena Gate.** The doors bar from the inside. They open only when Krenn falls.
+
+**Talking.** Krenn hires crawlers. He'll offer the goblins' job here if they haven't taken it, and he'll take a bribe of the Rat King's crown or Yipzak's lizard.
+
+### The Goblin War
+Tick each move that landed before the party arrives.
+
+{{margin-top:0px
+| ☐ | Move | How | Krenn's fight changes |
+|:-:|:--|:--|:--|
+| ☐ | Kobold Sappers | Take Yipzak's job, or show him a way into goblin land | Kobolds trap the hall: Krenn starts 2 HP down and loses Rally! |
+| ☐ | Rat Plague | Kite a rat squad into the larder (G3) | Goblin squads have 1 fewer member; Krenn loses Martial Discipline |
+| ☐ | Snik Dealt With | Kill Snik, or turn him | Nobody heals Krenn; a turned Snik drops one Fire Totem on him |
+| ☐ | Alliance Assault | Working for the alliance, tell them when you're going in | A kobold squad and a rat squad tie up Krenn's goblins for 2 rounds |
+}}
+
+The skeletons never join this war.
+
+\column
+
+### Who's in the Hall
+- **Warlord Krenn Halfhelm.**
+- A **Goblin Cutthroat Squad** (3), plus a second squad (3) if no war move landed.
+- **Snik and his squad**, if Snik is alive and hasn't been turned.
+
+### Villain Actions
+*Krenn uses one villain action at the end of each of rounds 1, 2 and 3, immediately after a player's spotlight. They cost no Aggro.*
+
+**1. Shields Up.** Krenn shakes off every condition and gains 2 temporary HP. "Is that all?"
+
+**2. Burn the Bridges.** Krenn kicks over the braziers. Oil runs down the middle of the hall and goes up in flames, cutting it in two. Crossing costs 1 damage.
+
+**3. Execution Swing.** Krenn picks whoever has hurt him most. *Melee Attack Roll:* +3. *Hit:* 3 damage and Prone. *Miss:* the target is pinned under his blade (Restrained) until they use an action and beat his Strength score of 16 with an Athletics check.
+
+### Running the Fight
+Krenn fights from the middle of his squads for Martial Discipline. He uses Rally! when a squad drops below half. Use the boss title card before the first spotlight.
+
+### The Turn
+Krenn falls, one hand still on his half-helm. **Neighborhood Boss Box** (Appendix B) and achievement **Warlord, Interrupted**. On his throne: a scroll of orders from a city boss on Floor 2, recruiting "warlords with ambition." The System announces the party's name floor-wide.
+
+{{pageNumber 16}}
+{{footnote KRENN'S HALL}}
+
+\page
+
+# Stat Blocks
+All creatures use the Crawler Rules. **Squad saves:** crawlers roll against the listed score. **Leaders roll** d20 + their modifier.
+
+{{monster,frame,sb24
+## Giant Rat Squad
+*Squad of 3–4 Beasts*
+___
+**AC** 8 &nbsp;&nbsp; **Attack** +1<br>
+**HP** 1 per rat (pool 3–4)<br>
+**Speed** 30 ft., Swim 20 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 6 | −2 | 6 | DEX | 14 | +2 | 14 | CON | 10 | +0 | 10 |
+| INT | 2 | −4 | 2 | WIS | 10 | +0 | 10 | CHA | 4 | −3 | 4 |
+}}
+___
+**Run For It** DC 14
+### Aggro Options
+***Swarming Bite (1 Aggro).*** *Squad Attack:* +1 vs. AC. *Hit:* 1 damage, +1 per other rat that joins. If three or more rats join, the target is knocked Prone.
+}}
+
+{{monster,frame,sb24
+## Kobold Trapper Squad
+*Squad of 3–4 Humanoids*
+___
+**AC** 9 &nbsp;&nbsp; **Attack** +1<br>
+**HP** 1 per kobold (pool 3–4)<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 7 | −2 | 7 | DEX | 13 | +1 | 13 | CON | 9 | −1 | 9 |
+| INT | 9 | −1 | 9 | WIS | 8 | −1 | 8 | CHA | 8 | −1 | 8 |
+}}
+___
+**Run For It** DC 13
+### Aggro Options
+***Spear Jab (1 Aggro).*** *Squad Attack:* +1 vs. AC. *Hit:* 1 damage, +1 per other kobold that joins. One kobold drops a caltrop tile beside the target: the next creature to enter it takes 1 damage.
+}}
+
+\column
+
+{{monster,frame,sb24
+## Goblin Cutthroat Squad
+*Squad of 3–4 Humanoids*
+___
+**AC** 10 &nbsp;&nbsp; **Attack** +2<br>
+**HP** 2 per goblin (pool 6–8)<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 8 | −1 | 8 | DEX | 14 | +2 | 14 | CON | 10 | +0 | 10 |
+| INT | 10 | +0 | 10 | WIS | 8 | −1 | 8 | CHA | 8 | −1 | 8 |
+}}
+___
+**Run For It** DC 14
+### Aggro Options
+***Scimitar Rush (1 Aggro).*** *Squad Attack:* +2 vs. AC. *Hit:* 1 damage, +1 per other goblin that joins. *Nimble Escape:* afterward, the squad moves 10 feet without provoking.
+}}
+
+{{monster,frame,sb24
+## Skeleton Conscript Squad
+*Squad of 3–4 Undead*
+___
+**AC** 10 &nbsp;&nbsp; **Attack** +1<br>
+**HP** 2 per skeleton (pool 6–8)<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 10 | +0 | 10 | DEX | 9 | −1 | 9 | CON | 15 | +2 | 15 |
+| INT | 6 | −2 | 6 | WIS | 8 | −1 | 8 | CHA | 5 | −3 | 5 |
+}}
+___
+**Run For It** DC 9
+### Traits
+***Reassemble.*** A skeleton killed by anything but a Blunt weapon or fire returns to the pool at the end of the round.
+### Aggro Options
+***Rusted Spears (1 Aggro).*** *Squad Attack:* +1 vs. AC. *Hit:* 1 damage, +1 per other skeleton that joins, and the target is pushed 5 feet.
+}}
+
+{{pageNumber 17}}
+{{footnote STAT BLOCKS}}
+
+\page
+
+{{monster,frame,sb24
+## Death Dozer
+*Goblin war cart, crew of 3 (run as one squad)*
+___
+**AC** 11 &nbsp;&nbsp; **Attack** +2<br>
+**HP** 2 per goblin (pool 6)<br>
+**Speed** 40 ft. (tunnels 10 ft. wide or more)
+___
+**Run For It** DC 8; automatic into a tunnel too narrow for the cart
+### Traits
+***Crew Losses.*** At 4 HP the spear-gunner falls (no Spear Poke). At 2 HP the driver falls: the cart stops, and the last goblin fights on foot.
+### Aggro Options
+***Ram (1 Aggro).*** The cart charges in a line. *Attack:* +2 vs. AC against one target. *Hit:* 1 damage, +1 per other living goblin, and the target is pushed 10 feet.
+
+***Spear Poke (1 Aggro).*** *Ranged Attack:* +2, range 20 ft. *Hit:* 1 damage, and the target's speed is halved until the end of its next spotlight.
+}}
+
+{{monster,frame,sb24
+## Snik Two-Fires
+*Goblin Shaman, Leader*
+___
+**AC** 10 &nbsp;&nbsp; **Attack** +3<br>
+**HP** 6<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 8 | −1 | −1 | DEX | 14 | +2 | +2 | CON | 10 | +0 | +0 |
+| INT | 13 | +1 | +1 | WIS | 12 | +1 | +1 | CHA | 10 | +0 | +0 |
+}}
+___
+**Lockdown** Smoke Door
+### Traits
+***Healer of the Warband.*** While Snik lives, his squad heals 1 HP at the end of each round.
+
+***Legendary Resistance (1).*** Snik succeeds on a failed save, but his squad stops healing.
+### Aggro Options
+***Hex Bolt (1 Aggro).*** *Ranged Attack:* +3, range 60 ft. *Hit:* damage table, and the target's next roll has −2.
+
+***Fire Totem (2 Aggro).*** A totem flares in a 10-foot square. Each creature that starts its turn there takes 1 damage. Or Snik heals his squad's pool by 2.
+}}
+
+\column
+
+{{monster,frame,sb24
+## Yipzak the Wyrmcaller
+*Kobold, Leader, with Lord Incineratus*
+___
+**AC** 10 &nbsp;&nbsp; **Attack** +3<br>
+**HP** 5<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 7 | −2 | −2 | DEX | 14 | +2 | +2 | CON | 10 | +0 | +0 |
+| INT | 12 | +1 | +1 | WIS | 10 | +0 | +0 | CHA | 12 | +1 | +1 |
+}}
+___
+**Lockdown** Rockfall
+### Traits
+***Trapmaster.*** Kobold squads in his lair have +1 Attack.
+
+***Legendary Resistance (1).*** Yipzak succeeds on a failed save, but Lord Incineratus panics and can't breathe fire until the end of the next round.
+### Aggro Options
+***Tripwire (1 Aggro).*** One crawler within 30 feet makes Acrobatics vs. DC 12 or falls Prone, and the next attack against them deals +1.
+
+***"Dragon" Breath (2 Aggro).*** Lord Incineratus breathes a 15-foot cone. Each creature in it: Endurance DC 12. *Failure:* 1 damage, 2 if it failed by 5 or more. *Success:* nothing.
+}}
+
+{{monster,frame,sb24
+## The Rat King
+*Swarm of fused rats, Leader*
+___
+**AC** 9 &nbsp;&nbsp; **Attack** +3<br>
+**HP** 6<br>
+**Speed** 20 ft., Swim 20 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 10 | +0 | +0 | DEX | 12 | +1 | +1 | CON | 14 | +2 | +2 |
+| INT | 8 | −1 | −1 | WIS | 10 | +0 | +0 | CHA | 6 | −2 | −2 |
+}}
+___
+**Lockdown** Swarm the Exit
+### Traits
+***Many Bodies.*** Takes 1 less damage from anything but fire.
+
+***Legendary Resistance (1).*** Succeeds on a failed save, but loses Many Bodies until the end of the round.
+### Aggro Options
+***Many Mouths (1 Aggro).*** One attack roll against every creature next to it. *Hit:* damage table, and the target is Poisoned (−1 to rolls) until it drinks a potion or rests.
+
+***Unravel (2 Aggro, once).*** Three rats tear free and become a new Giant Rat Squad (3).
+}}
+
+{{pageNumber 18}}
+{{footnote STAT BLOCKS}}
+
+\page
+
+{{monster,frame,sb24
+## The Bone Sergeant
+*Skeleton officer, Leader*
+___
+**AC** 11 &nbsp;&nbsp; **Attack** +3<br>
+**HP** 7<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 14 | +2 | +2 | DEX | 10 | +0 | +0 | CON | 15 | +2 | +2 |
+| INT | 8 | −1 | −1 | WIS | 12 | +1 | +1 | CHA | 10 | +0 | +0 |
+}}
+___
+**Lockdown** Portcullis
+### Traits
+***Shield Wall.*** +1 AC while a skeleton squad stands.
+
+***Legendary Resistance (1).*** Succeeds on a failed save, but his squad loses Reassemble for the round.
+### Aggro Options
+***Spear Lunge (1 Aggro).*** *Melee Attack:* +3, reach 10 ft. *Hit:* damage table, and the target is pushed 10 feet.
+
+***War Drum (2 Aggro, once).*** Every skeleton squad in the room returns to full pool.
+}}
+
+{{monster,frame,sb24
+## Darlene Okafor
+*Crawler, retired ER nurse*
+___
+**AC** 9 &nbsp;&nbsp; **Attack** +0<br>
+**HP** 4<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 9 | −1 | −1 | DEX | 10 | +0 | +0 | CON | 10 | +0 | +0 |
+| INT | 12 | +1 | +1 | WIS | 13 | +1 | +1 | CHA | 10 | +0 | +0 |
+}}
+___
+**Skills** Medicine +3
+### Traits
+***Triage.*** Once per fight, Darlene brings a Dying crawler to 1 HP without using an action.
+}}
+
+\column
+
+{{monster,frame,sb24
+## Warlord Krenn Halfhelm
+*Hobgoblin, Neighborhood Boss*
+___
+**AC** 12 &nbsp;&nbsp; **Attack** +3<br>
+**HP** 10<br>
+**Speed** 30 ft.
+___
+{{ab24
+| | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
+|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|:--|:-:|:-:|:-:|
+| STR | 16 | +3 | +3 | DEX | 12 | +1 | +1 | CON | 14 | +2 | +2 |
+| INT | 10 | +0 | +0 | WIS | 10 | +0 | +0 | CHA | 13 | +1 | +1 |
+}}
+___
+**Lockdown** Arena Gate
+### Traits
+***Martial Discipline.*** +1 damage when one of his goblins is next to the target.
+
+***Iron Half-Helm.*** The first damage Krenn takes each round is reduced by 1.
+
+***Legendary Resistance (2).*** Krenn succeeds on a failed save. Each use costs him: either he loses his next 2-Aggro option, or Iron Half-Helm stops working until the end of the round.
+### Aggro Options
+***Longsword (1 Aggro).*** *Melee Attack:* +3, reach 5 ft. *Hit:* damage table, and Krenn shoves the target 10 feet or knocks it Prone.
+
+***Rally! (2 Aggro).*** A goblin squad attacks immediately and heals 2.
+### Villain Actions
+See Krenn's Hall: Shields Up, Burn the Bridges, Execution Swing.
+}}
+
+{{wide
+<div class="artBand" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/krenn-ink.webp');
+position:relative; top:0px; left:0px;
+height:200px; background-size:contain; background-position:50% 50%; background-repeat:no-repeat"></div>
+}}
+
+{{pageNumber 19}}
+{{footnote STAT BLOCKS}}
+
+\page
+
+# Conclusion
+The session ends when the party takes the stairs, leaves the quadrant after beating a leader, or falls.
+
+{{descriptive
+The stairs go down further than they should. At the bottom, the System chimes. "Floor One complete. Congratulations, Crawler. You are now Level 3. Floor Two timer has begun." A pause. "You'd be amazed how many don't get this far."
+}}
+
+### Ways It Can Land
+- **Straight to the stairs (~1½ h).** Fewer boxes, but they're alive, and every unopened box carries down.
+- **Two leaders (~3 h).** Achievement **Tourist Trap** (Gold box).
+- **Krenn (~3 h).** The Neighborhood Boss Box and the System announcing their names floor-wide. Something on Floor 2 has heard of them.
+- **Total party kill.** The System reads each crawler's recap: kills, achievements, cause of death. "Thank you for your contribution."
+
+### Seeds for Floor 2
+- Race and class selection unlocks on Floor 3.
+- Krenn's orders: a city boss on Floor 2 is recruiting.
+- Darlene's husband is somewhere below.
+- The roll-call ledger: Jallow's world reached Floor 6. What happened to its winner?
+- Every unopened box carries down.
+
+\column
+
+### Achievements
+Each awards a box at the next safe room.
+
+{{margin-top:0px
+| Achievement | Trigger | Box |
+|:--|:--|:-:|
+| First Blood | First kill. "It was probably trying to kill you, so we'll allow it." | Bronze |
+| Learning Experience | First natural 1. "You got worse at winning and better at learning." | Bronze |
+| Emergency Contact | Bring a Dying ally back | Bronze |
+| Diplomatic Immunity | Accept a monster's quest | Bronze |
+| Double Agent | Take both sides' jobs. "Bold. Stupid. Bold." | Bronze |
+| Bonehead | A skeleton reassembles three times on you | Bronze |
+| Crowd Control | Start a border fight | Bronze |
+| Exterminator | Kill the Rat King and its full squad | Silver |
+| Not a Dragon | Defeat or befriend Yipzak | Silver |
+| Unpaid Intern | Defeat Snik | Silver |
+| Unlicensed Demolition | Destroy the Death Dozer | Silver |
+| Nurse on Call | Free Darlene | Silver |
+| At Ease | Complete the Sergeant's quest | Silver |
+| Tourist Trap | Defeat two leaders | Gold |
+| Warlord, Interrupted | Defeat Krenn | Boss |
+| Cautious | Descend after one leader. "Very wise. Very boring." | Bronze |
+}}
+
+{{pageNumber 20}}
+{{footnote CONCLUSION}}
+
+\page
+
+# Appendix A: Loot
+
+### Bronze Box (d6)
+{{margin-top:0px
+| d6 | Contents |
+|:-:|:--|
+| 1 | 2 health potions |
+| 2 | 2 jar bombs |
+| 3 | Mana potion and a torch |
+| 4 | Party Popper (Hype) |
+| 5 | Spell Tome: Glitter Bomb |
+| 6 | 10 gp and a coupon for "one free hug" from Mister Tumbly |
+}}
+
+### Silver Box (d6)
+{{margin-top:0px
+| d6 | Contents |
+|:-:|:--|
+| 1 | Leather jacket (+1 AC, chest) |
+| 2 | Spell Tome: Magic Missile, Fire Spark or Mend (choose) |
+| 3 | **Boots of the Quick Exit** (Uncommon): +2 to Run For It |
+| 4 | **Whetstone of Sharpness:** one weapon gains +1 weapon skill (enchantment) |
+| 5 | **Lucky Sock** (Uncommon): once per long rest, gain 1 Hype |
+| 6 | Bandolier with 3 jar bombs |
+}}
+
+### Gold Box (d4)
+{{margin-top:0px
+| d4 | Contents |
+|:-:|:--|
+| 1 | **Ring of Brawn** (Rare, attune): +1 Strength |
+| 2 | **Ring of Grace** (Rare, attune): +1 Dexterity |
+| 3 | **Ring of Grit** (Rare, attune): +1 Constitution |
+| 4 | **Ring of Wits** (Rare, attune): +1 Intelligence |
+}}
+
+\column
+
+### Neighborhood Boss Box
+The System sets out a podium. The party chooses: **one Rare item for every crawler**, or **the grand prize for one**.
+
+{{margin-top:0px
+| Prize | Effect |
+|:--|:--|
+| Warlord's Bracers (Rare, attune) | +1 Strength; +1 damage when an ally is next to your target |
+| Goblin-Hide Cloak (Rare, attune) | +1 Dexterity; once per fight, move 10 feet after attacking without provoking |
+| Shaman's Ember Charm (Rare, attune) | +1 Intelligence; +2 maximum mana; learn Fire Spark |
+| Banner of the Hall (Rare, attune) | +1 Charisma; bonus action, once per fight, plant it: allies within 10 feet get +1 AC while it stands |
+| **Grand prize: The Other Half** (Epic, attune) | The other half of Krenn's helmet. +1 Constitution and +1 AC. Once per floor, when you would drop to 0 HP, you instead appear in the nearest safe room at 1 HP. |
+}}
+
+{{descriptive
+"Choose wisely. Or quickly. We're on a schedule."
+}}
+
+{{pageNumber 21}}
+{{footnote APPENDIX A: LOOT}}
+
+\page
+
+# Appendix B: The Kobold Hoard
+Each crawler who searches the hoard (K3) rolls once. Duplicates become 5 gp.
+
+{{margin-top:0px
+| d8 | Item |
+|:-:|:--|
+| 1 | A health potion that tastes like pennies |
+| 2 | 12 gp in mismatched coins |
+| 3 | **Shiny Spoon** (Uncommon): +1 Thievery while held; kobolds are polite to you |
+| 4 | **Miner's Lamp Helmet** (Uncommon): +1 AC (head); light 20 feet |
+| 5 | A Spell Tome: Fire Spark |
+| 6 | 2 jar bombs wrapped in a sock |
+| 7 | **Cursed: Crown of the Kobold King** (looks Rare). +1 Charisma, but every kobold that sees it attacks you to take it. It can't be removed until a long rest. |
+| 8 | **Cursed: Lucky Rabbit's Foot** (looks Uncommon). Gain 1 Hype now. Your next natural 1 counts as two natural 1s: two epic fails, and the skill goes up by 2. |
+}}
+
+\column
+
+## Credits and Legal
+**Written by** Scout (Digital Mythmaker). Premise, rules and cast are Scout's. Made with The Homebrewery by NaturalCrit.
+
+**Art.** Generated in Higgsfield for this adventure; the goblin map is a Higgsfield generation directed by Scout.
+
+{{note
+##### Notices
+*Floor One: Welcome, Crawler* is unofficial fan content inspired by the *Dungeon Crawler Carl* series by Matt Dinniman. It is not affiliated with or endorsed by the author or publisher, and contains no text from the novels.
+
+*Welcome, Crawler* is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at [www.dndbeyond.com/srd](https://www.dndbeyond.com/srd). The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at [creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+Free to share; not to be sold or paywalled.
+}}
+
+{{wide
+<div class="artBand" style="background-image:url('https://raw.githubusercontent.com/scoutheid-me/dnd-encounter-art/main/welcome-crawler/stairwell.webp');
+position:relative; top:0px; left:0px;
+height:230px; background-size:cover; background-position:50% 60%"></div>
+}}
+
+{{pageNumber 22}}
+{{footnote APPENDIX B: THE KOBOLD HOARD}}
+
+@@PACK@@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Oswald:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap');
+/* ACTIVE PACK: SYSTEM CORRIDOR (Welcome, Crawler) — white-panel corridor paper, slate ink, System-blue accent used for AI messages only */
+:root, .page {
+  --paper: #e8eae4;  --ink: #1d2126;   --accent: #1a2f66; --rule: #6b7480;
+  --deep: #22282f;   --on-deep: #e9edf0; --stripe: rgba(107,116,128,.13);
+  --read-bg: #f2f3ee; --note-bg: #d9e8f2; --note-mark: '\25C6';
+  --cover-title: #f1f6fa; --cover-sub: #7fd6ff;
+  --display-font: 'Orbitron', 'Oswald', sans-serif; --head-font: 'Oswald', sans-serif; --read-font: 'Crimson Pro', serif;
+  --page-texture: linear-gradient(90deg, transparent 49.7%, rgba(120,128,140,.18) 49.9%, rgba(120,128,140,.18) 50.1%, transparent 50.3%),
+                  linear-gradient(0deg, transparent 49.7%, rgba(120,128,140,.14) 49.9%, rgba(120,128,140,.14) 50.1%, transparent 50.3%),
+                  radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.5), transparent 62%),
+                  radial-gradient(ellipse at center, transparent 62%, rgba(40,46,56,.22) 100%);
+  --wc-mask: url('https://homebrewery.naturalcrit.com/assets/waterColorMasks/center/0001.webp');
+}
+.page:not(:has(.frontCover))::before { content: ''; display: block !important; position: absolute; inset: 12px; z-index: -1;
+  pointer-events: none; height: auto !important; width: auto !important;
+  border: 3px double var(--rule); opacity: .5; }
+body .page:not(:has(.frontCover)) { background-image: var(--page-texture); background-size: 50% 25%, 50% 25%, auto, auto; background-repeat: repeat, repeat, no-repeat, no-repeat; }
+.page .sideArt { mix-blend-mode: multiply; }
+.page .descriptive { box-shadow: 0 0 0 1px var(--rule), inset 0 0 14px rgba(80,90,100,.12), 2px 4px 8px rgba(0,0,0,.2); }
+.page .monster.frame { background-color: #eef0ea; }
+.page .note { border-left: 4px solid #2fb8f0; }
+
+@@LIB@@
+/* images are inline raw links in the Text tab */
