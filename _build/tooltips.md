@@ -12,12 +12,12 @@ Any crawler can say "Inspect" about a creature they can see, as a free action. T
 ### Mob Tooltips
 {{note
 ##### [INSPECT] Giant Rat Squad
-"GIANT RATS. Level 1 Beast. Alone, a rat is a snack with teeth. Together, a rat is a rat times however many rats are biting you. Three or more on one target, and you hit the floor. *Tip: kill them one at a time. Or don't. It's your funeral. Probably."
+"GIANT RATS. Level 1 Beast. Alone, a rat is a snack with teeth. Together, a rat is a rat times however many rats are biting you. Three or more on one target, and you hit the floor. *Tip: kill them one at a time. Or don't. It's your funeral. Probably.*"
 }}
 
 {{note
 ##### [INSPECT] Kobold Trapper Squad
-"KOBOLDS. Level 1 Humanoid. They were here before you, which means they've had time to decorate. Every spear jab comes with a free caltrap. *Tip: look at the floor before you step on it. Revolutionary, I know.*"
+"KOBOLDS. Level 1 Humanoid. They were here before you, which means they've had time to decorate. Every spear jab comes with a free caltrop. *Tip: look at the floor before you step on it. Revolutionary, I know.*"
 }}
 
 {{note
@@ -59,5 +59,5 @@ Any crawler can say "Inspect" about a creature they can see, as a free action. T
 ### Boss Tooltip (read automatically)
 {{note
 ##### [BOSS] Warlord Krenn Halfhelm
-"WARLORD KRENN HALFHELM. Level 6 Neighborhood Boss. Hobgoblin Warlord. Lost half a helmet running away once and has been compensating ever since. His half-helm shaves 1 off the first hit each round. He hits harder when a goblin is next to you. He can shrug off two spells and two saves, but each one costs him. **Weakness:** the goblins' war. Every kill the kobolds and rats make on his side is one fewer goblin next to you. *Do try to make him look foolish. He's very sensitive.*"
+"WARLORD KRENN HALFHELM. Level 6 Neighborhood Boss. Hobgoblin Warlord. Lost half a helmet running away once and has been compensating ever since. His half-helm shaves 1 off the first hit each round. He hits harder when a goblin is next to you. He can shrug off two failed saves, but each one costs him. **Weakness:** the goblin war. The more the kobolds and rats have bled his goblins, the weaker he is when you arrive. *Do try to make him look foolish. He's very sensitive.*"
 }}
